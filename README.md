@@ -82,19 +82,6 @@ class FarzeenImran:
 
 ---
 
-### 🚀 Featured Projects
-
-<!-- Replace each row with a real repo as you publish it. Keep this to your best 4–6. -->
-
-| Project | What it is | Stack |
-|---|---|---|
-| 📚 [**rag-eval-lab**](https://github.com/farzeennimran) | Production-style RAG with hybrid search, reranking, citations and an eval harness comparing configs | `Python` `Azure AI Search` `OpenAI` |
-| 🤖 [**incident-triage-agent**](https://github.com/farzeennimran) | Multi-agent DevOps assistant that reads logs, queries metrics and proposes fixes | `Agents` `Tool calling` `Tracing` |
-| ☁️ [**foundry-terraform-stack**](https://github.com/farzeennimran) | One-command Azure AI Foundry environment: models, search, safety, monitoring, all in Terraform | `Terraform` `Azure` `AI Foundry` |
-| ⚙️ [**llmops-pipeline**](https://github.com/farzeennimran) | CI/CD that runs prompt and eval regression tests on every PR, then deploys to AKS | `GitHub Actions` `Docker` `AKS` |
-
----
-
 ### 📊 GitHub Activity
 
 <p align="center">
