@@ -32,11 +32,13 @@ class FarzeenImran:
 
 ### 🧠 What I do
 
+- 🧠 **LLMs & Generative AI**: production LLM apps: prompt design, structured outputs, tool calling, safety
 - 🤖 **AI Agents**: multi-agent systems with tool calling, memory, guardrails and tracing
-- 📚 **RAG**: ingestion → chunking → hybrid search → reranking → grounded answers, measured with evals
+- 📚 **RAG & Search**: ingestion → chunking → hybrid search → reranking → grounded answers, measured with evals
 - ☁️ **Azure AI Foundry**: model deployments, agent service, content safety and evaluation runs
+- 🔄 **MLOps / LLMOps**: model & prompt versioning, eval gates in CI, monitoring and tracing in production on Azure ML
+- ⚙️ **DevOps & CI/CD**: pipelines on GitHub Actions, Azure DevOps and GitLab CI; containerised apps on AKS
 - 🏗️ **Infra as Code**: everything provisioned with Terraform, nothing clicked in a portal
-- ⚙️ **LLMOps / DevOps**: containerised AI apps on AKS, CI/CD with prompt and eval regression checks
 - 🔁 **Automation**: LLM-powered workflows that remove manual work from real business processes
 
 ---
