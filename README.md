@@ -85,6 +85,19 @@ class FarzeenImran:
 
 ---
 
+### 🏅 Certifications
+
+<!-- Click a badge to verify it. Add AI-103 (Azure AI Apps and Agents Developer Associate) here once earned. -->
+
+<p align="left">
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/FarzeenImran-1876/1ED0C5025AEDF8FE?sharingId=853FD8E3C31E132D"><img src="https://img.shields.io/badge/AB--100-Agentic_AI_Business_Solutions_Architect_Expert-0078D4?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI%2BPHBhdGggZmlsbD0iI2YzNTMyNSIgZD0iTTEgMWgxMHYxMEgxeiIvPjxwYXRoIGZpbGw9IiM4MWJjMDYiIGQ9Ik0xMiAxaDEwdjEwSDEyeiIvPjxwYXRoIGZpbGw9IiMwNWE2ZjAiIGQ9Ik0xIDEyaDEwdjEwSDF6Ii8%2BPHBhdGggZmlsbD0iI2ZmYmEwOCIgZD0iTTEyIDEyaDEwdjEwSDEyeiIvPjwvc3ZnPg%3D%3D" alt="Microsoft Certified: Agentic AI Business Solutions Architect Expert (AB-100)" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/FarzeenImran-1876/3BC0286526FA66BA?sharingId=853FD8E3C31E132D"><img src="https://img.shields.io/badge/AI--102-Azure_AI_Engineer_Associate-0078D4?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI%2BPHBhdGggZmlsbD0iI2YzNTMyNSIgZD0iTTEgMWgxMHYxMEgxeiIvPjxwYXRoIGZpbGw9IiM4MWJjMDYiIGQ9Ik0xMiAxaDEwdjEwSDEyeiIvPjxwYXRoIGZpbGw9IiMwNWE2ZjAiIGQ9Ik0xIDEyaDEwdjEwSDF6Ii8%2BPHBhdGggZmlsbD0iI2ZmYmEwOCIgZD0iTTEyIDEyaDEwdjEwSDEyeiIvPjwvc3ZnPg%3D%3D" alt="Microsoft Certified: Azure AI Engineer Associate (AI-102)" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-us/FarzeenImran-1876/871C36F989726CC4?sharingId=853FD8E3C31E132D"><img src="https://img.shields.io/badge/GH--300-GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot certification (GH-300)" /></a>
+  <a href="https://www.credly.com/badges/9ee5510b-657d-46e7-a2e4-cc7936ecbfaa/public_url"><img src="https://img.shields.io/badge/Microsoft-Frontier_Transformation_Engineer-5C2D91?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI%2BPHBhdGggZmlsbD0iI2YzNTMyNSIgZD0iTTEgMWgxMHYxMEgxeiIvPjxwYXRoIGZpbGw9IiM4MWJjMDYiIGQ9Ik0xMiAxaDEwdjEwSDEyeiIvPjxwYXRoIGZpbGw9IiMwNWE2ZjAiIGQ9Ik0xIDEyaDEwdjEwSDF6Ii8%2BPHBhdGggZmlsbD0iI2ZmYmEwOCIgZD0iTTEyIDEyaDEwdjEwSDEyeiIvPjwvc3ZnPg%3D%3D" alt="Frontier Transformation Engineer badge (Microsoft)" /></a>
+</p>
+
+---
+
 ### ✍️ Articles on Medium
 
 <!-- Hand-picked: add a row whenever a project gets its write-up. -->
