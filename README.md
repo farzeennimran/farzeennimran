@@ -85,6 +85,19 @@ class FarzeenImran:
 
 ---
 
+### ✍️ Articles on Medium
+
+<!-- Hand-picked: add a row whenever a project gets its write-up. -->
+
+| Article | What you'll learn |
+|---|---|
+| 📚 [**Implementing RAG with Azure AI**](https://medium.com/@farzeeenimran/implementing-rag-with-azure-ai-how-retrieval-augmented-generation-actually-works-and-how-to-691fab8385ec) | How retrieval-augmented generation actually works, and how to build it on Azure AI |
+| ☁️ [**Microsoft Foundry Explained**](https://medium.com/@farzeeenimran/microsoft-foundry-explained-models-agents-knowledge-connectors-the-practical-guide-3352f5d3e914) | A practical guide to Foundry's models, agents, knowledge and connectors |
+
+➡️ [All articles on Medium](https://medium.com/@farzeeenimran)
+
+---
+
 ### 📊 GitHub Activity
 
 <p align="center">
