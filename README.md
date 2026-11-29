@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/farzeennimran">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=Building+AI+agents+that+actually+ship+%F0%9F%A4%96;RAG+pipelines+with+real+evals+%F0%9F%93%9A;LLMs+on+Azure+AI+Foundry+%E2%98%81%EF%B8%8F;Infra+as+code+with+Terraform+%F0%9F%8F%97%EF%B8%8F;Automating+everything+with+CI%2FCD+%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=Building+AI+agents+that+actually+ship+%F0%9F%A4%96;RAG+pipelines+with+real+evals+%F0%9F%93%9A;LLMs+on+Azure+AI+Foundry+%E2%98%81%EF%B8%8F;Automating+everything+with+CI%2FCD+%E2%9A%99%EF%B8%8F;Writing+it+all+up+on+Medium+%E2%9C%8D%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
