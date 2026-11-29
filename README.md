@@ -32,8 +32,8 @@ class FarzeenImran:
 
 ### 🧠 What I do
 
-- 🧠 **LLMs & Generative AI**: production LLM apps: prompt design, structured outputs, tool calling, safety
 - 🤖 **AI Agents**: multi-agent systems with tool calling, memory, guardrails and tracing
+- 🧠 **LLMs & Generative AI**: production LLM apps: prompt design, structured outputs, tool calling, safety
 - 📚 **RAG & Search**: ingestion → chunking → hybrid search → reranking → grounded answers, measured with evals
 - ☁️ **Azure AI Foundry**: model deployments, agent service, content safety and evaluation runs
 - 🔄 **MLOps / LLMOps**: model & prompt versioning, eval gates in CI, monitoring and tracing in production on Azure ML
