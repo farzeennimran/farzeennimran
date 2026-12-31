@@ -107,7 +107,8 @@ class FarzeenImran:
 | 📚 [**Implementing RAG with Azure AI**](https://medium.com/@farzeeenimran/implementing-rag-with-azure-ai-how-retrieval-augmented-generation-actually-works-and-how-to-691fab8385ec) | How retrieval-augmented generation actually works, and how to build it on Azure AI |
 | ☁️ [**Microsoft Foundry Explained**](https://medium.com/@farzeeenimran/microsoft-foundry-explained-models-agents-knowledge-connectors-the-practical-guide-3352f5d3e914) | A practical guide to Foundry's models, agents, knowledge and connectors |
 | 🛡️ [**Azure AI Gateway**](https://medium.com/@farzeeenimran/how-to-apply-guardrails-to-foundry-llms-a-practical-guide-to-azure-ai-gateway-26f2b046dbcf?sharedUserId=farzeeenimran) | A guide to implementing guardrails on Foundry LLMs |
-| ☁️ [**Guardrails for AI Agents**](https://medium.com/@farzeeenimran/i-asked-an-ai-agent-to-unlock-a-colleagues-account-it-said-yes-dbd72ec660f1?sharedUserId=farzeeenimran) | Security gateway for AI agents with NeMo Guardrails, LiteLLM and MCP |
+| 🔍 [**Guardrails for AI Agents**](https://medium.com/@farzeeenimran/i-asked-an-ai-agent-to-unlock-a-colleagues-account-it-said-yes-dbd72ec660f1?sharedUserId=farzeeenimran) | Security gateway for AI agents with NeMo Guardrails, LiteLLM and MCP |
+| 🐠 [**NeMo Guardrails**](https://medium.com/@farzeeenimran/nemo-guardrails-explained-why-when-and-how-to-use-it-7620cdee4165?sharedUserId=farzeeenimran) | A guide to NeMo Guardrails|
 
 ➡️ [All articles on Medium](https://medium.com/@farzeeenimran)
 
