@@ -23,7 +23,7 @@
 ```python
 class FarzeenImran:
     role       = "AI Engineer"
-    focus      = ["AI Agents", "LLMs", "RAG", "Azure AI Foundry", "Automation", "DevOps"]
+    focus      = ["AI Agents", "AI Security", "Guardrails", "LLMs", "Azure AI Foundry", "Automation", "DevOps"]
     ships_with = ["Python", "Terraform", "Docker", "Kubernetes", "CI/CD"]
     believes   = "If it doesn't have evals and a pipeline, it isn't production."
 
@@ -34,6 +34,7 @@ class FarzeenImran:
 ### 🧠 What I do
 
 - 🤖 **AI Agents**: multi-agent systems with tool calling, memory, guardrails and tracing
+- 🔎 **Guardrails**: prompt injection, jailbreak, off-topic drift, token, cost, tool-call, PII, PHI, PCI, secrets, hallucinations, behavioral, human-in-the-loop guardrails
 - 🧠 **LLMs & Generative AI**: production LLM apps: prompt design, structured outputs, tool calling, safety
 - 📚 **RAG & Search**: ingestion → chunking → hybrid search → reranking → grounded answers, measured with evals
 - ☁️ **Azure AI Foundry**: model deployments, agent service, content safety and evaluation runs
