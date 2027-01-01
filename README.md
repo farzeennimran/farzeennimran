@@ -34,7 +34,7 @@ class FarzeenImran:
 ### 🧠 What I do
 
 - 🤖 **AI Agents**: multi-agent systems with tool calling, memory, guardrails and tracing
-- 🔎 **Guardrails**: prompt injection, jailbreak, off-topic drift, token, cost, tool-call, PII, PHI, PCI, secrets, hallucinations, behavioral, human-in-the-loop guardrails
+- 🔎 **Guardrails**: prompt injection, jailbreak, off-topic drift, token, cost, tool-call, PII, secrets, hallucinations, behavioral, human-in-the-loop guardrails
 - 🧠 **LLMs & Generative AI**: production LLM apps: prompt design, structured outputs, tool calling, safety
 - 📚 **RAG & Search**: ingestion → chunking → hybrid search → reranking → grounded answers, measured with evals
 - ☁️ **Azure AI Foundry**: model deployments, agent service, content safety and evaluation runs
